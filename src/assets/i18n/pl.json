@@ -1,0 +1,33 @@
+{
+  "Lang": "pl",
+  "TITLE": "Back2Roots - Wyjątkowe meble - Autorskie projekty",
+  "Imie_nazwisko": "Imie Nazwisko",
+  "Wiadomosc": "Wiadomość",
+  "Onas": "O nas",
+  "OnasText": "<p>Jesteśmy oddani tworzeniu wyjątkowych, niepowtarzalnych mebli, które wyrywają się trendom i nurtom,<br />panującym wśród innych producentów.<br />Łącząc tradycyjne techniki rzemieślnicze z nowoczesną technologią, naturalne materiały z awangardową bryłą,<br />pragniemy stworzyć unikatowe, personalizowane produkty.<br />Produkty, które nadadzą Waszym domom wyjątkowego smaku.</p><br><p> Zamiłowanie do surowych materiałów, takich jak stal, drewno, czy skóra, jest fundamentem tego, kim\njesteśmy; definiuje rzeczy, które tworzymy.\n</p>\n<p>Bo to właśnie wiekowe elementy są naszą główną inspiracją; ich unikatowy klimat, nieoczywistość i historia,\nktóra nie może zostać zapominana.\n</p>\n<ul>\n<li>Jesteśmy producentem ręcznie wykonywanych, jedynych w swoim rodzaju mebli oraz elementów\nwyposażenia domu.\n</li>\n<li>Nasze produkty oferowane są w jednostkowych, lub małoseryjnych egzemplarzach - gwarantujemy\nnietuzinkowość, niepospolitość.\n</li>\n<li>Wykonujemy indywidualne projekty, według upodobań i wskazówek klienta.</li>\n</ul>\n\n\n<p>Pokaż swoją wyjątkowość. Wyraź ją za pomocą nieszablonowych mebli.</p>\n<p>Bądź SOBĄ, nie podążaj za tłumem.</p><br><br><br>",
+  "Kontakt":"Kontakt",
+  "Wymiary": "Wymiary",
+  "Szerokosc": "Szerokość",
+  "Dlugosc": "Długość",
+  "Wysokosc": "Wysokość",
+  "wyslij": "Wyślij",
+  "rodoTekstSmall": "Wyrażam zgodę na przetwarzanie moich danych osobowych przez firmę Back2Roots w celu\nudzielenia odpowiedzi, w tym przedłożenia oferty jeśli o nią pytam. Moje dane osobowe\nbędą przetwarzane do czasu cofnięcia zgody lub przez okres niezbędny do ustalenia,\ndochodzenia lub obrony roszczeń. Mam prawo dostępu do danych, sprostowania, usunięcia\nlub ograniczenia przetwarzania, sprzeciwu, wniesienia skargi do organu nadzorczego i do\nprzeniesienia danych.",
+  "products": {
+    "strapchair": {
+      "opis": "<p>Klasyczna bryła, klasyczne materiały. Motywem przewodnim tego projektu zostały pasy skórzane,\n    stanowiące zarówno element ozdobny jak i konstrukcyjny. Całość utrzymana w ciemnej tonacji\n    barw, elegancko i nowocześnie, wkomponuje się w nowoczesny wystrój wnętrza. Stanowić będzie\n    zarówno element determinujący wystrój pomieszczenia jak i doskonale uzupełni całość. Strap\n    chair użyty może zostać do stworzenia kompletu wypoczynkowego lub funkcjonować solo.</p>",
+      "dane": "<li>konstrukcja z kształtownika stalowego</li>\n    <li>Oparcie i siedzisko wykonane ze skóry nappa.</li>\n    <li>Malowany proszkowo</li>\n    <li>Detale z drewna dębowego</li>\n    <li>Skórzane pasy</li>"
+    },
+    "craneLamp": {
+      "opis": "<p>Pomysł na ponowne wykorzystanie 200-letniej belki, znalezionej w trakcie podróży, przyszedł\n    nagle…. żuraw portowy, stal, miedź. Z tych 3 rzeczy i chęci minimalnej ingerencji w drzewo,\n    zrodziła się lampa. Nie wisząca, lecz stojąca – dająca ciepłe światło niczym kominek. Ten\n    unikat nienachalnie nada niepowtarzalnego, industrialnego klimatu każdemu pomieszczeniu.</p>",
+      "dane": "<li>200 letnia dębowa belka</li>\n<li>lite stalowe elementy</li>\n<li>wykończenie detali 100% miedzią, nakładaną galwanicznie, zabezpieczoną przed\n    utlenianiem\n</li>"
+    },
+    "boltTable": {
+      "dane": "<li>Industrial design</li>\n<li>Lita stal gr 8mm – trawiona, ręcznie szlifowana (ekspozycja stali)</li>\n<li>Pręty stalowe gwintowane klasy 8.8, oksydowane</li>\n<li>Malowany proszkowo</li>\n<li>Szkło hartowane gr 10mm Opti-white</li>",
+      "opis": " "
+    },
+    "aviator": {
+      "opis": "<p>Ideą powstania Aviatora było stworzenie mebla ekskluzywnego, wyjątkowego, który będzie ozdobą\n    każdej\n    przestrzeni. Najwyższej jakości, starannie wyselekcjonowana, nie wyprawiana skóra stanowi\n    jego\n    najważniejszy element. Stylistyka konstrukcji nawiązująca do aeronautyki z początku XX w.\n    spaja nowoczesny\n    design z klasycznymi materiałami. Nie można przejść obok niego obojętnie.</p> ",
+      "dane": "<li> unikatowy design</li>\n<li> naturalna skóra bydlęca, garbowana roślinnie, ręcznie szyta i barwiona</li>\n<li> laserowo wycinane elementy stalowe</li>\n\n<li> malowany proszkowo</li>"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: back2roots
+    runtime: static
+    buildCommand: npm install --legacy-peer-deps && npm run build:prod
+    staticPublishPath: dist/browser
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html

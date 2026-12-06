@@ -1,0 +1,26 @@
+{
+  "assets/home/images/gal/lamp/slide.jpg": {
+    "mobile": "20% 50%"
+  },
+  "assets/home/images/gal/lamp/slide-2.jpg": {
+    "mobile": "68% 50%"
+  },
+  "assets/home/images/gal/fotel/slide.jpg": {
+    "mobile": {
+      "pos": "50% 50%",
+      "size": "75%"
+    }
+  },
+  "assets/home/images/gal/shezlong/slide.jpg": {
+    "mobile": {
+      "pos": "65% 50%",
+      "size": "109%"
+    }
+  },
+  "assets/home/images/gal/shezlong/slide-5.jpg": {
+    "mobile": {
+      "pos": "65% 50%",
+      "size": "96%"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "Lang": "en",
+  "TITLE": "Back2Roots - Unique furniture - original projects",
+  "Imie_nazwisko": "First name Last Name",
+  "Wiadomosc": "Message",
+  "Onas": "About us",
+  "OnasText": "<p>We are committed to creating unique, original furniture that breaks through the trends and currents of other manufacturers.</p><br><p>By combining traditional craftsmanship techniques with modern technology, natural materials and avant-garde shape, we want to create unique, personalized products. Products that will give your home singularity and extravagance.</p><br><p> A passion for raw materials such as steel, wood and leather is the foundation of who we are; it defines the things we create. Because the centuries-old elements are our main inspiration; their unique climate, ambiguity and history, which must not be forgotten.</p>\n<ul>\n<li>We are a modern manufacturer of handmade, unique furniture and home furnishings. \n</li>\n<li>Our products are offered in individual or small series - we guarantee their extraordinary and uncommon character.\n</li>\n<li>We carry out individual projects according to the customer's preferences and guidelines.</li>\n</ul>\n\n\n<p>Show your uniqueness. Express it with unconventional furniture. <br> Be YOURSELF, do not follow the crowd.</p>\n<p><br><br></p>",
+  "Kontakt":"Contact",
+  "Wymiary": "Dimensions",
+  "Szerokosc": "Width",
+  "Dlugosc": "Length",
+  "Wysokosc": "Height",
+  "wyslij": "Send",
+  "rodoTekstSmall": "I consent to the processing of my personal data by the company Back2Roots in order to answer, including submitting an offer if I ask her. My personal data will be processed until the consent is withdrawn or for the period necessary to establish, investigate or defend claims. I have the right to access my data, rectify, delete or limit my processing, objection, lodge a complaint with the supervisory authority, and upload data.",
+  "products": {
+    "strapchair": {
+      "opis": "<p>Classic shape, classic materials. The leitmotif of this project are leather belts, which are both an ornamental and a structural element. The whole, maintained in a dark tone of colours, elegantly and modernly, will blend in with the modern interior design. It will be both an element determining the decor of the room and a perfect complement to the whole. Strap chair can be used to create a holiday set or function solo.</p>",
+      "dane": "<li>construction of steel section</li>\n <li>Backrest and seat made of nappa leather</li>\n    <li>powder coated</li>\n    <li>details made of oak wood</li>\n    <li>leather belts</li>"
+    },
+    "craneLamp": {
+      "opis": "<p>The idea of reusing the 200-year-old beam found during the journey came suddenly... a port crane, steel, copper. Out of these 3 things and the desire for minimal interference in the tree, a lamp was born. Not hanging, but standing - giving warm light like a fireplace. Crane lamp will give a unique, industrial atmosphere to every room.</p>",
+      "dane": "<li>200-years-old oak beam</li>\n<li>solid steel elements</li>\n<li>finishing of parts with 100% copper, applied galvanically, oxidation-protected</li>"
+    },
+    "boltTable": {
+      "dane": "<li>8mm solid steel – pickled, hand-polished (steel exposure)</li>\n<li>threaded steel bars, class 8.8, oxidized</li>\n<li>powder coated </li>\n<li>tempered glass 10mm thick. Opti-white</li>",
+      "opis": "<p>Unique conference table . The original design of the steel decomposition of the support refers in an innovative way to the best traditions of the industrial style. The complicated form of the base determined the minimalist use of materials. Perfect for your company's conference room.</p>"
+    },
+    "aviator": {
+      "opis": "<p>The idea behind the creation of Aviator was to design an exclusive, unique piece of furniture that would decorate any space.  Top quality, carefully selected, untreated leather is its most important element. The design of the structure, which refers to the aeronautics of the early twentieth century, combines modern design with classic materials. You cannot pass by it indifferently. </p> ",
+      "dane": "<li>unique design</li>\n<li> natural cowhide, vegetable tanned, hand sewn and dyed</li>\n<li>laser-cut steel parts</li>\n\n<li>powder coated</li>"
+    }
+  }
+}

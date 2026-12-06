@@ -1,0 +1,869 @@
+<style>
+    #spinner {
+        display: block;
+        position: absolute !important;
+        width: 40px;
+        top: 50%;
+        left: 50%;
+        height: 40px;
+        margin-top: -25px;
+        margin-left: -15px;
+        border-radius: 100%;
+        transform: scale(1.4);
+        -webkit-transition: all 600ms ease-in-out;
+        -moz-transition: all 600ms ease-in-out;
+        -ms-transition: all 600ms ease-in-out;
+        -o-transition: all 600ms ease-in-out;
+        transition: all 600ms ease-in-out;
+        -webkit-animation: skscaleout 1s infinite ease-in-out;
+        -o-animation: skscaleout 1s infinite ease-in-out;
+        animation: skscaleout 1s infinite ease-in-out;
+        z-index: 999999999999999999999999999999;
+    }
+    @keyframes skscaleout {
+        0% {
+            opacity: 0.8;
+            /*transform: scale(1);*/
+        }
+        50% {
+            opacity: 0.3;
+            /*transform: scale(2.0);*/
+        }
+
+    }
+    .back_spinner{
+        position: absolute;
+        background-color: #1b1f22;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 99999999999999999999999999999;
+    }
+</style>
+<div class="back_spinner"></div>
+<div id="spinner">
+
+    <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+         x="0px" y="0px"
+         viewBox="0 0 61.2 61.2" style="enable-background:new 0 0 61.2 61.2;" xml:space="preserve">
+<style type="text/css">
+	.st0 {
+        fill: #FFFFFF;
+        opacity: 0.8;
+    }
+</style>
+        <g>
+	<path class="st0" d="M25.5,2.2c-12.7,0-23.2,10.2-23.2,23c-0.1,13,10.5,23.3,23.2,23.3c12.6,0,23.1-10.1,23.2-23
+		C48.7,12.7,38.2,2.3,25.5,2.2z M46.1,20.7c-0.2,0.1-0.4,0.1-0.6,0.2c-0.3,0.1-0.6,0-0.8-0.2c-0.8-0.9-1.6-1.8-2.5-2.7
+		c0-0.1-0.1-0.1-0.1-0.2c0,0,0,0,0,0c0,0,0,0,0,0c0.5,0.1,1,0.2,1.6,0.4c0.6,0.1,1.2,0.3,1.8,0.4C45.8,19.3,46,20,46.1,20.7z
+		 M36.7,7.4c1.3,0.8,2.5,1.8,3.6,2.9c2.1,2,3.7,4.4,4.8,7.1c-0.6-0.1-1.1-0.3-1.7-0.4c-1.6-0.4-3.3-0.8-4.9-1.2
+		c-0.8-0.2-1.4,0-1.9,0.6c-0.4,0.4-0.8,0.9-1.2,1.4c-0.8,0.9-1.6,1.8-2.4,2.7c-0.5,0.6-1.1,1-1.9,1.2c-1.4,0.4-2.7,0.9-4.1,1.3
+		c-0.1,0-0.1,0-0.2,0.1c0,0,0,0-0.1,0c0-0.1,0.1-0.3,0.1-0.4c1-1.5,2-2.9,3-4.4c0.2-0.3,0.5-0.5,0.8-0.6c0.6-0.2,1.2-0.4,1.8-0.6
+		c0.6-0.2,1-0.7,1.4-1.1c0.4-0.5,0.9-1,1.3-1.5c0.2-0.2,0.4-0.2,0.6-0.1c1.1,0.3,2.2,0.6,3.3,0.9c0,0,0.1,0,0.1,0
+		c0.3,0.1,0.5-0.1,0.4-0.4c0-0.1-0.1-0.1-0.2-0.1c-0.8-0.2-1.7-0.4-2.5-0.7c-0.4-0.1-0.7-0.2-1.1-0.3c-0.4-0.1-0.8,0.1-1,0.4
+		c-0.5,0.6-1,1.2-1.6,1.8c-0.3,0.3-0.6,0.5-1,0.7c-0.5,0.2-1,0.3-1.5,0.5c-0.1,0-0.1,0-0.2,0.1c0.1-0.6,0.1-1.2,0.2-1.8
+		c0.1-1.1,0.3-2.3,0.4-3.4c0.1-0.4,0.1-0.9,0.2-1.3c0.1-0.3,0.2-0.6,0.6-0.7C33.4,9,35,8.3,36.5,7.6C36.6,7.5,36.6,7.4,36.7,7.4z
+		 M29.4,34c0,0.2,0.1,0.6,0.1,1.2v2.4c0,0.3,0,0.5,0,0.7c0,0.2,0,0.4,0.1,0.5c0,0.2,0.1,0.3,0.1,0.5c0.1,0.2,0.1,0.3,0.2,0.5h-0.2
+		c-0.2,0-0.4-0.1-0.5-0.2c-0.1,0-0.1-0.1-0.2-0.2c-0.1-0.1-0.2-0.2-0.3-0.4c0,0,0-0.1-0.1-0.1c0-0.1-0.1-0.1-0.1-0.2
+		c0,0-0.1-0.1-0.1-0.1c-0.1,0-0.1-0.1-0.2-0.1c0.1-0.1,0.1-0.2,0.2-0.3c0,0,0-0.1,0-0.2c0-0.1,0-0.2,0-0.3v-2.9c0-0.1,0-0.2-0.1-0.3
+		c0-0.1-0.1-0.1-0.2-0.1c0,0,0,0-0.1,0c-0.1,0-0.1,0-0.2,0v3.4c0,0.1,0,0.2,0,0.3c0,0.1,0,0.1,0,0.2c0,0.1,0.1,0.2,0.2,0.3h-1.6
+		c0.1-0.1,0.1-0.2,0.2-0.2c0.1-0.1,0.1-0.1,0.1-0.2c0-0.1,0-0.2,0-0.2c0-0.1,0-0.2,0-0.4v-6.9c0-0.1,0-0.3,0-0.4c0-0.1,0-0.2,0-0.3
+		c-0.1-0.1-0.2-0.3-0.3-0.4h1.8c0.1,0,0.2,0,0.3,0c0.1,0,0.1,0,0.2,0c0.2,0,0.3,0.2,0.4,0.4c0,0.1,0.1,0.3,0.1,0.4
+		c0,0.2,0.1,0.4,0.1,0.7v1.3c0,0.5-0.1,0.8-0.2,1c-0.1,0.2-0.3,0.3-0.5,0.4C29.1,33.7,29.3,33.8,29.4,34z M27.1,8.2
+		c0.1-0.8,0.2-1.7,0.3-2.5c0.1-0.5,0.1-1,0.2-1.5c0.1,0,0.3,0,0.4,0c1.2,0.2,2.4,0.4,3.6,0.8c1.4,0.4,2.7,1,4,1.7
+		c-0.1,0-0.1,0.1-0.2,0.1c-1.4,0.6-2.7,1.3-4.1,1.9c-0.7,0.3-1,0.9-1.2,1.6c-0.1,0.4-0.1,0.9-0.2,1.3c-0.4-0.9-1.1-1.3-1.7-1.9
+		c-0.3-0.3-0.6-0.5-1-0.8C27.1,8.8,27.1,8.5,27.1,8.2z M25.5,4.1c0.5,0,1,0,1.5,0.1c-0.1,0.6-0.2,1.3-0.2,1.9
+		c-0.1,0.7-0.2,1.5-0.3,2.2c-0.1,0.5,0.1,0.8,0.5,1.1c0.6,0.5,1.2,1,1.8,1.5c0.3,0.3,0.6,0.6,0.7,1c0.1,0.2,0.2,0.5,0.3,0.7
+		c0,0,0,0.1,0,0.2c-0.2,1.2-0.3,2.5-0.5,3.7c0,0.3-0.1,0.5-0.3,0.7c-1.1,1.5-2.1,3.1-3.2,4.6c0,0-0.1,0.1-0.1,0.1c0-0.1,0-0.2,0-0.3
+		c0-1.7,0-3.4,0-5.1c0-1-0.2-1.9-0.6-2.8c-0.8-1.5-1.5-3-2.2-4.6c-0.2-0.4-0.2-0.8,0-1.3c0.7-1.3,1.4-2.6,2.2-3.9
+		C25.3,4.1,25.4,4.1,25.5,4.1z M24.7,31c0-0.1,0-0.2,0-0.3c0-0.2-0.1-0.3-0.3-0.3c-0.1,0-0.2,0.1-0.3,0.3c0,0.1,0,0.3,0,0.6v0.8
+		l-1,0.4v-1.4c0-0.5,0-0.8,0.1-1c0.1-0.3,0.2-0.5,0.4-0.6c0.2-0.1,0.5-0.2,0.9-0.2c0.4,0,0.7,0.1,0.9,0.3c0.2,0.2,0.3,0.3,0.3,0.5
+		c0,0.1,0,0.2,0.1,0.3c0,0.1,0,0.3,0,0.4v1.3c0,0.3,0,0.6,0,0.7c0,0.2-0.2,0.4-0.4,0.7l-0.6,0.7c-0.1,0.1-0.2,0.2-0.3,0.3
+		c-0.1,0.1-0.1,0.1-0.1,0.2c0,0.1,0,0.2-0.1,0.3c0,0.1,0,0.3,0,0.5v1.8h0.6v-1.6l1-0.5v3.1H23v-2.7c0-0.6,0-1,0.1-1.2
+		c0.1-0.1,0.3-0.4,0.6-0.7l0.3-0.3c0.1,0,0.1-0.1,0.2-0.1c0.1-0.1,0.1-0.1,0.2-0.2c0.2-0.2,0.2-0.3,0.3-0.4c0,0,0-0.1,0-0.2
+		c0-0.1,0-0.2,0-0.3v-0.8C24.7,31.2,24.7,31.1,24.7,31z M20.7,4.7c0.8-0.2,1.6-0.3,2.5-0.4c0.2,0,0.5,0,0.7-0.1
+		c-0.6,1.1-1.2,2.3-1.9,3.4c-0.4,0.7-0.4,1.4,0,2.2c0.7,1.4,1.4,2.8,2.1,4.3c0.2,0.3,0.3,0.6,0.5,0.9c0.2,0.4,0.2,0.8,0.2,1.1
+		c0,1.6,0,3.3,0,4.9c0,0.2,0,0.5,0,0.7c0,0,0,0,0,0c-0.4-0.5-0.7-1-1.1-1.5c-0.7-1-1.3-1.9-2-2.9c-0.3-0.5-0.8-0.9-1.3-1.2
+		c-0.8-0.4-1.7-0.9-2.5-1.4c-0.2-0.1-0.2-0.2-0.1-0.4c0.1-0.2,0.2-0.4,0.3-0.6c0.4-0.7,0.4-1.4,0.3-2.1c-0.1-0.7-0.2-1.4-0.3-2.1
+		c0-0.4,0.1-0.7,0.4-0.9c0.9-0.7,1.7-1.4,2.6-2.2c0.1-0.1,0.1-0.1,0-0.2c-0.1-0.1-0.2-0.2-0.3-0.3c-0.2,0.2-0.4,0.4-0.6,0.5
+		c-0.8,0.6-1.5,1.3-2.3,1.9c-0.3,0.2-0.4,0.5-0.4,0.9c0,0.5,0.1,1,0.1,1.6c0.1,0.5,0.1,1.1,0.2,1.6c0,0.3,0,0.6-0.2,0.9
+		c-0.1,0.3-0.3,0.6-0.4,1c-0.1,0-0.1,0-0.2-0.1c-0.5-0.3-1-0.5-1.5-0.8c-0.3-0.2-0.5-0.4-0.5-0.8c-0.1-1.4-0.2-2.9-0.3-4.3
+		c0-0.5-0.1-0.9-0.1-1.4C16.5,6,18.5,5.2,20.7,4.7z M6.4,15.9c1-2,2.3-3.8,3.9-5.4c1-1,2.1-1.9,3.3-2.7c0,0.5,0.1,1.1,0.1,1.6
+		c0.1,1.2,0.2,2.4,0.3,3.7c0.1,0.7,0.4,1.2,1,1.5c1.4,0.8,2.8,1.5,4.2,2.3c0.3,0.2,0.6,0.3,0.9,0.5c0.2,0.2,0.5,0.4,0.7,0.7
+		c0.9,1.4,1.9,2.8,2.8,4.1c0.1,0.2,0.2,0.4,0.1,0.6c-0.1,0-0.1,0-0.2-0.1c-1.8-0.6-3.6-1.2-5.4-1.8c-0.1,0-0.3,0-0.5,0
+		c-0.3,0-0.7,0.1-1,0.2c-0.1,0-0.2,0-0.3-0.1c-0.2-0.3-0.4-0.7-0.6-1c-0.3-0.5-0.7-0.8-1.2-1.1c-0.7-0.4-1.5-0.8-2.2-1.2
+		c-0.3-0.2-0.5-0.4-0.5-0.8c-0.1-1.1-0.2-2.3-0.3-3.4c0-0.3-0.2-0.2-0.4-0.2c-0.2,0-0.2,0.1-0.2,0.2c0.1,1,0.2,2.1,0.3,3.1
+		c0,0.1,0,0.1,0,0.2c-0.1,0.6,0.3,1,0.8,1.3c0.7,0.4,1.5,0.8,2.2,1.2c0.4,0.2,0.8,0.5,1,0.9c0.2,0.3,0.4,0.6,0.6,1
+		c-0.5,0.1-1,0.2-1.5,0.3c-0.8,0.1-1.5,0.3-2.3,0.4c-0.1,0-0.1,0-0.2,0.1c-0.4,0.1-0.5,0.1-0.8-0.2c-0.6-0.8-1.3-1.7-1.9-2.5
+		c-0.8-1.1-1.7-2.2-2.5-3.4c0-0.1-0.1-0.1-0.1-0.2C6.4,15.8,6.4,15.9,6.4,15.9C6.4,16,6.4,15.9,6.4,15.9z M6.3,16.1
+		c0,0,0,0.1-0.1,0.1C6.2,16.2,6.2,16.2,6.3,16.1z M4.1,25.7c0-0.1,0-0.2,0-0.3c0-0.3,0-0.6,0-0.8c0-0.7,0.1-1.3,0.2-1.9
+		c0.2-1.2,0.4-2.5,0.8-3.7c0.2-0.7,0.5-1.4,0.8-2.1c0.1,0,0.1,0.1,0.2,0.2c1.4,1.8,2.7,3.7,4.1,5.5c0.4,0.6,1,0.8,1.7,0.6
+		c0.8-0.2,1.7-0.3,2.5-0.5c1.1-0.2,2.2-0.4,3.2-0.6c0.1,0,0.3,0,0.4,0c1.8,0.6,3.5,1.2,5.3,1.8c0.1,0,0.4,0.2,0.7,0.3
+		c0,0.1,0,0.2,0.1,0.3c0.3,1.2,0.2,2.8,0.1,3.6L4.3,28C4.2,27.2,4.2,26.4,4.1,25.7z M20.7,37.7c0-0.1,0-0.2-0.1-0.3
+		c0-0.1,0-0.1-0.1-0.2c0-0.1,0-0.1-0.1-0.2l-0.9-2.8v3c0,0.1,0,0.3,0,0.4c0,0.1,0,0.2,0,0.3c0,0.1,0,0.2,0.1,0.3
+		c0,0.1,0.1,0.2,0.1,0.3h-1.6c0.1-0.2,0.2-0.3,0.3-0.4c0-0.1,0-0.1,0-0.2c0-0.1,0-0.2,0-0.4v-6.9c0-0.3,0-0.5-0.1-0.6
+		c0-0.1-0.1-0.2-0.3-0.4h1.6c-0.2,0.3-0.3,0.7-0.3,1.2V33l0.7-2.2c0.1-0.2,0.1-0.4,0.2-0.6c0-0.2,0.1-0.3,0.1-0.3c0-0.1,0-0.2,0-0.2
+		c0-0.1,0-0.2-0.1-0.3h1.7c-0.1,0.1-0.2,0.2-0.3,0.3c-0.1,0.1-0.1,0.2-0.2,0.3c0,0.1-0.1,0.2-0.1,0.3c0,0.1-0.1,0.3-0.2,0.5
+		l-0.8,2.7l1.2,3.7c0.1,0.2,0.1,0.4,0.2,0.5c0,0.1,0.1,0.2,0.1,0.2c0.1,0.1,0.1,0.2,0.2,0.3c0.1,0.1,0.1,0.2,0.2,0.2h-1.7
+		c0.1-0.1,0.1-0.2,0.1-0.3c0-0.1,0-0.2,0-0.2C20.8,37.8,20.8,37.7,20.7,37.7z M16.9,30.7c0-0.1,0-0.2,0-0.2c0-0.2-0.1-0.3-0.3-0.3
+		c-0.1,0-0.2,0.1-0.3,0.2c-0.1,0.1-0.1,0.3-0.1,0.6v5.8c0,0.3,0,0.5,0.1,0.6c0,0.2,0.1,0.2,0.3,0.2c0.2,0,0.3-0.1,0.3-0.3
+		c0-0.1,0-0.1,0-0.2c0-0.1,0-0.2,0-0.4v-1.7l1-0.4v2.3c0,0.7-0.1,1.1-0.3,1.3c-0.2,0.2-0.6,0.4-1,0.4c-0.2,0-0.4,0-0.5-0.1
+		c-0.2-0.1-0.3-0.2-0.4-0.3c-0.1-0.1-0.2-0.3-0.3-0.5c0-0.1,0-0.2-0.1-0.3c0-0.1,0-0.3,0-0.4V31c0-0.2,0-0.3,0-0.4
+		c0-0.1,0-0.2,0.1-0.3c0-0.1,0.1-0.2,0.1-0.3c0-0.1,0.1-0.2,0.2-0.2c0.3-0.2,0.6-0.3,1-0.3c0.4,0,0.8,0.1,1,0.4
+		c0.1,0.1,0.2,0.3,0.2,0.5c0.1,0.2,0.1,0.5,0.1,0.8v1.6c-0.4,0-0.7,0.1-1,0.4v-1.8C16.9,31,16.9,30.8,16.9,30.7z M11.4,37
+		c0,0.5-0.1,0.8-0.2,1c-0.2,0.3-0.5,0.4-1.1,0.4H8.5c0.1-0.1,0.1-0.2,0.2-0.2c0-0.1,0.1-0.2,0.1-0.2c0-0.1,0-0.1,0-0.3s0-0.3,0-0.4
+		v-6.9c0-0.4-0.1-0.7-0.3-0.9h1.2c0.2,0,0.4,0,0.5,0c0.1,0,0.2,0,0.3,0c0.4,0.1,0.6,0.3,0.7,0.5c0.1,0.2,0.2,0.7,0.2,1.3v1.2
+		c0,0.4-0.1,0.7-0.2,0.9c-0.1,0.2-0.3,0.3-0.5,0.4c0.3,0.1,0.5,0.2,0.6,0.4c0,0.1,0,0.2,0.1,0.4c0,0.2,0,0.4,0,0.7L11.4,37L11.4,37z
+		 M14.8,37.7c0,0.1,0,0.2,0.1,0.2c0,0.1,0.1,0.2,0.2,0.4h-1.5c0-0.1,0.1-0.2,0.1-0.2c0-0.1,0.1-0.2,0.1-0.2c0-0.1,0-0.2,0-0.2
+		s0-0.2,0-0.3v-1.6l-0.7,0.3v1.6c0,0.1,0,0.1,0,0.2c0,0.1,0,0.1,0,0.1c0,0.1,0.1,0.2,0.1,0.2c-0.2,0.1-0.4,0.2-0.4,0.4
+		c-0.2,0.2-0.3,0.3-0.4,0.4c-0.1,0.1-0.1,0.2-0.1,0.2c-0.1,0.1-0.2,0.2-0.3,0.2s-0.2,0.1-0.3,0.1c0.2-0.5,0.4-1.1,0.4-1.7v-6.5
+		c0-0.8,0.1-1.3,0.2-1.5c0.2-0.3,0.6-0.5,1.1-0.5h1.7c-0.1,0.2-0.2,0.3-0.2,0.4c0,0.1-0.1,0.1-0.1,0.2c0,0.1,0,0.2,0,0.3v7.1
+		C14.8,37.6,14.8,37.7,14.8,37.7z M35.3,41c-0.1,0-0.2,0-0.3-0.1c-0.2,0-0.3,0-0.4,0.1c-0.4,0.3-0.8,0.7-1.2,1c0,0,0,0-0.1,0.1
+		c0,0,0,0,0,0c0,0,0,0,0,0c0.3,0,0.5-0.1,0.8-0.1c0.3-0.1,0.6-0.1,0.9-0.2c-0.1,0.2-0.2,0.3-0.2,0.5c-0.3,0-0.6,0.1-0.9,0.2
+		c-0.8,0.2-1.6,0.3-2.5,0.5c-0.4,0.1-0.7,0-1-0.2c-0.2-0.2-0.4-0.3-0.6-0.5c-0.4-0.3-0.8-0.7-1.2-1c-0.3-0.2-0.6-0.4-1-0.5
+		c-0.7-0.2-1.4-0.3-2-0.5c0,0-0.1,0-0.1,0c0,0,0,0,0,0c0,0.1,0,0.1,0.1,0.2c0.5,0.6,1,1.1,1.5,1.7c0.1,0.1,0.2,0.2,0.4,0.2
+		c0.3,0.1,0.6,0.2,0.9,0.2c0.3,0.1,0.5,0.2,0.7,0.4c0.2,0.2,0.4,0.4,0.7,0.6c0.1,0.1,0.2,0.1,0.3,0.1c0.5-0.1,1.1-0.2,1.6-0.3
+		c0,0,0,0,0,0c0.1,0,0.2,0,0.2,0.1c0,0-0.1,0-0.1,0c-0.4,0.1-0.8,0.2-1.2,0.3c-0.2,0-0.4,0.1-0.5,0.1c-0.2,0-0.4,0-0.5-0.1
+		c-0.3-0.2-0.5-0.5-0.8-0.7c-0.1-0.1-0.3-0.2-0.5-0.2c-0.3-0.1-0.5-0.1-0.8-0.2c0,0-0.1,0-0.1,0c0,0.2,0.1,0.5,0.1,0.7
+		c0.1,0.4,0.1,0.9,0.2,1.3c0,0.2,0.1,0.3,0.1,0.5c0,0.1,0.1,0.2,0.3,0.3c0.8,0.3,1.6,0.5,2.3,0.8c0,0,0,0,0.1,0.1
+		c-0.2,0.1-0.3,0.2-0.5,0.2c0,0-0.1,0-0.1,0c-0.7-0.2-1.4-0.5-2-0.7c-0.4-0.1-0.5-0.3-0.6-0.6c0-0.2-0.1-0.3-0.1-0.5
+		c-0.2,0.3-0.5,0.5-0.8,0.7c-0.2,0.1-0.3,0.2-0.5,0.3c-0.1,0.1-0.2,0.2-0.1,0.3c0.1,0.3,0.1,0.6,0.2,0.9c0,0.2,0.1,0.4,0.1,0.6
+		c-0.1,0-0.2,0-0.3,0c0-0.2-0.1-0.5-0.1-0.7c0-0.3-0.1-0.6-0.1-0.8c0-0.2,0.1-0.3,0.2-0.4c0.3-0.2,0.6-0.4,0.9-0.6
+		c0.2-0.1,0.3-0.2,0.4-0.4c0-0.1,0.1-0.2,0.2-0.3c0,0,0,0,0-0.1c-0.1-0.5-0.1-0.9-0.2-1.4c0-0.1-0.1-0.2-0.1-0.3
+		c-0.5-0.6-1.1-1.2-1.6-1.8c0,0,0,0-0.1-0.1c0,0.1,0,0.1,0,0.1c0,0.6,0,1.3,0,1.9c0,0.4-0.1,0.7-0.3,1.1c-0.4,0.6-0.7,1.2-1.1,1.7
+		c-0.1,0.2-0.1,0.3,0,0.5c0.4,0.5,0.7,1,1.1,1.5c-0.2,0-0.4,0-0.6,0c-0.3-0.4-0.6-0.9-0.9-1.3c-0.2-0.3-0.2-0.6,0-0.8
+		c0.3-0.5,0.7-1.1,1-1.6c0.1-0.1,0.1-0.2,0.2-0.4c0.1-0.1,0.1-0.3,0.1-0.4c0-0.6,0-1.3,0-1.9c0-0.1,0-0.2,0-0.3c0,0,0,0,0,0
+		c-0.2,0.2-0.4,0.4-0.5,0.6c-0.3,0.4-0.7,0.7-1,1.1c-0.2,0.2-0.4,0.3-0.6,0.4c-0.4,0.2-0.8,0.3-1.3,0.5c-0.1,0-0.1,0.1-0.1,0.1
+		c0,0.1,0.1,0.2,0.1,0.2c0.2,0.3,0.2,0.5,0.1,0.8c0,0.3-0.1,0.5-0.1,0.8c0,0.2,0,0.3,0.2,0.4c0.4,0.3,0.9,0.5,1.3,0.8
+		c0,0,0.1,0,0,0.1c0,0-0.1,0.1-0.1,0.1c-0.1-0.1-0.2-0.1-0.3-0.2c-0.4-0.2-0.8-0.5-1.2-0.7c-0.1-0.1-0.2-0.2-0.2-0.3
+		c0-0.2,0-0.4,0.1-0.6c0-0.2,0.1-0.4,0.1-0.6c0-0.1,0-0.2-0.1-0.4c-0.1-0.1-0.1-0.2-0.2-0.4c0,0-0.1,0-0.1,0
+		c-0.2,0.1-0.5,0.2-0.7,0.3c-0.2,0.1-0.2,0.2-0.3,0.3c0,0.6-0.1,1.1-0.2,1.6c0,0.2,0,0.3,0,0.5c-0.2-0.1-0.4-0.2-0.5-0.3
+		c0-0.2,0-0.4,0.1-0.6c0-0.5,0.1-0.9,0.1-1.4c0-0.2,0.2-0.4,0.5-0.6c0.7-0.3,1.4-0.6,2.1-0.9c0.2-0.1,0.3-0.1,0.5-0.2
+		c0.1-0.1,0.2-0.2,0.3-0.2c0.5-0.5,0.9-1,1.4-1.6c0.1-0.1,0.1-0.1,0-0.2c0,0-0.1,0-0.1,0c-0.9,0.2-1.8,0.5-2.7,0.7
+		c-0.1,0-0.2,0-0.2,0c-0.2,0-0.3,0-0.5-0.1c-0.1,0-0.1,0-0.1,0c-0.1,0.1-0.2,0.3-0.3,0.4c-0.1,0.2-0.4,0.3-0.6,0.4
+		c-0.4,0.1-0.7,0.3-1.1,0.4c-0.2,0.1-0.2,0.2-0.3,0.3c0,0.4-0.1,0.9-0.2,1.3c0,0.1-0.1,0.1-0.2,0.1c-0.1,0-0.1,0-0.1-0.1
+		c0.1-0.4,0.1-0.8,0.2-1.2c0,0,0,0,0-0.1c0-0.2,0.1-0.4,0.4-0.5c0.4-0.1,0.7-0.3,1.1-0.4c0.2-0.1,0.4-0.2,0.5-0.4
+		c0.1-0.1,0.2-0.2,0.3-0.4c-0.3,0-0.5-0.1-0.8-0.1c-0.4-0.1-0.8-0.1-1.1-0.2c0,0-0.1,0-0.1,0c-0.2,0-0.3,0-0.4,0.1
+		c-0.3,0.3-0.6,0.6-0.9,1c-0.4,0.4-0.8,0.9-1.2,1.3c0,0,0,0-0.1,0.1c-0.1-0.1-0.2-0.3-0.3-0.4c0,0,0.1,0,0.1-0.1
+		c0.7-0.7,1.4-1.4,2-2.1c0.2-0.2,0.5-0.3,0.8-0.2c0.4,0.1,0.8,0.1,1.3,0.2c0.5,0.1,1.1,0.2,1.6,0.2c0.1,0,0.1,0,0.2,0
+		c0.9-0.2,1.8-0.4,2.6-0.7c0.1,0,0.2,0,0.2,0c0.2,0,0.5,0,0.7,0c0.3-0.1,0.5-0.3,0.6-0.6h0.3c0,0.1,0,0.3,0,0.4c0,0.1,0,0.1,0.1,0.1
+		c0.8,0.2,1.6,0.4,2.4,0.6c0.4,0.1,0.7,0.1,1.1,0.1c0.2,0,0.5,0,0.7,0.1c0.4,0.1,0.8,0.3,1.2,0.4c0.2,0.1,0.3,0.1,0.5,0
+		c0.5-0.2,1-0.5,1.5-0.7c0,0,0,0,0,0c0,0,0,0,0,0c0.1,0.2,0.1,0.2-0.1,0.2c-0.5,0.2-1,0.4-1.4,0.7c-0.2,0.1-0.4,0.1-0.6,0
+		c-0.3-0.1-0.7-0.2-1-0.4c-0.3-0.1-0.7-0.2-1.1-0.1c0.1,0.1,0.1,0.1,0.2,0.2c0.6,0.5,1.2,1,1.8,1.5c0.1,0.1,0.3,0.2,0.5,0.1
+		c0.4-0.1,0.9-0.2,1.3-0.3c0.1,0,0.1,0,0.2-0.1c0.5-0.4,1-0.9,1.6-1.3c0.2-0.2,0.4-0.2,0.7-0.1c0.1,0,0.2,0,0.3,0.1
+		C35.3,40.8,35.3,40.9,35.3,41z M30.1,36.8v-5.9c0-0.2,0-0.3,0-0.4c0-0.1,0-0.2,0.1-0.3c0.1-0.2,0.2-0.4,0.3-0.6
+		c0.3-0.2,0.6-0.4,1-0.4c0.4,0,0.7,0.1,1,0.4c0.1,0.1,0.1,0.2,0.2,0.3c0,0.1,0.1,0.2,0.1,0.4c0,0.1,0,0.2,0,0.3s0,0.3,0,0.6v5.5
+		c0,0.3,0,0.6-0.1,0.8c-0.1,0.2-0.1,0.4-0.2,0.5c-0.3,0.3-0.6,0.4-1,0.4s-0.7-0.1-1-0.4c-0.1-0.1-0.2-0.3-0.3-0.5
+		c0-0.1,0-0.2-0.1-0.3C30.1,37.1,30.1,37,30.1,36.8z M36,31.3v5.5c0,0.3,0,0.6-0.1,0.8c-0.1,0.2-0.1,0.4-0.2,0.5
+		c-0.3,0.3-0.6,0.4-1,0.4c-0.4,0-0.7-0.1-1-0.4c-0.1-0.1-0.2-0.3-0.3-0.5c0-0.1,0-0.2-0.1-0.3c0-0.1,0-0.3,0-0.4v-5.9
+		c0-0.2,0-0.3,0-0.4c0-0.1,0-0.2,0.1-0.3c0.1-0.2,0.2-0.4,0.3-0.6c0.3-0.2,0.6-0.4,1-0.4c0.4,0,0.7,0.1,1,0.4
+		c0.1,0.1,0.1,0.2,0.2,0.3c0,0.1,0.1,0.2,0.1,0.4c0,0.1,0,0.2,0,0.3C36,30.9,36,31.1,36,31.3z M39.8,30.9c-0.2-0.4-0.5-0.6-0.8-0.6
+		h-0.4v7c0,0.3,0,0.5,0,0.7c0.1,0.2,0.2,0.3,0.3,0.5h-1.6c0.1-0.2,0.2-0.3,0.3-0.4c0-0.1,0-0.1,0-0.2c0-0.1,0-0.2,0-0.4v-7.1h-0.4
+		c-0.1,0-0.2,0-0.3,0c-0.1,0-0.1,0-0.2,0.1c-0.1,0.1-0.3,0.2-0.4,0.5v-1.5h3.5L39.8,30.9L39.8,30.9z M42.8,32.9l-1-0.9v-0.8
+		c0-0.2,0-0.3,0-0.4c0-0.1,0-0.2,0-0.2c0-0.2-0.1-0.3-0.3-0.3c-0.1,0-0.2,0.1-0.3,0.2c0,0.1,0,0.1,0,0.2c0,0.1,0,0.2,0,0.3v0.9
+		c0,0.3,0.1,0.5,0.2,0.7c0.1,0.1,0.2,0.1,0.2,0.2c0.1,0.1,0.1,0.1,0.2,0.2c0.1,0.1,0.1,0.1,0.2,0.2c0.1,0.1,0.2,0.2,0.3,0.3
+		c0.1,0.1,0.2,0.2,0.3,0.3c0.1,0.1,0.1,0.2,0.2,0.4c0,0.1,0,0.2,0,0.4c0,0.2,0,0.4,0,0.6v1.6c0,0.6-0.1,1.1-0.3,1.3
+		c-0.2,0.3-0.6,0.4-1,0.4c-0.4,0-0.7-0.1-1-0.4c-0.1-0.1-0.1-0.1-0.2-0.2c0-0.1-0.1-0.2-0.1-0.3c0-0.1,0-0.2,0-0.3
+		c0-0.1,0-0.3,0-0.4V34l1,0.8v2c0,0.1,0,0.2,0,0.3c0,0.1,0,0.2,0,0.2c0.1,0.1,0.1,0.2,0.3,0.2c0.1,0,0.2-0.1,0.3-0.3
+		c0-0.1,0.1-0.3,0.1-0.6v-1.1c0-0.6-0.1-1-0.2-1.3c-0.1-0.2-0.3-0.4-0.6-0.7c-0.2-0.1-0.3-0.3-0.4-0.4c-0.1-0.1-0.2-0.2-0.2-0.2
+		c-0.1-0.1-0.2-0.3-0.2-0.4c0-0.2-0.1-0.3-0.1-0.6v-1.2c0-0.2,0-0.3,0-0.4c0-0.1,0-0.2,0-0.3c0.1-0.2,0.2-0.4,0.3-0.6
+		c0.3-0.2,0.6-0.4,1-0.4c0.4,0,0.8,0.1,1,0.4c0.2,0.2,0.3,0.7,0.3,1.3L42.8,32.9L42.8,32.9z M46.7,25.4c0,0.4,0,0.7,0,1.1
+		c0,0.3,0,0.5-0.1,0.8c0,0.3,0,0.5-0.1,0.8L27.4,28c-0.2-0.8-0.5-1.9-0.6-3c0-0.2,0-0.5,0-0.7c0-0.2,0.1-0.2,0.2-0.3
+		c1.6-0.5,3.2-1,4.8-1.6c0.7-0.3,1.4-0.3,2.1-0.2c0.5,0.1,1-0.1,1.4-0.3c0.8-0.4,1.6-0.7,2.3-1.1c0.3-0.2,0.6-0.2,1,0.1
+		c1,0.6,2,1.2,3,1.8c0,0,0.1,0,0.1,0c0,0,0,0,0,0c0.3-0.4,0.3-0.4-0.1-0.7c-1-0.6-1.9-1.2-2.9-1.8c-0.4-0.3-0.9-0.2-1.3,0
+		c-0.7,0.3-1.4,0.6-2,1c-0.7,0.4-1.3,0.4-2.1,0.3c0.1-0.1,0.2-0.3,0.3-0.4c1.2-1.3,2.4-2.7,3.6-4c0.3-0.3,0.5-0.4,0.9-0.3
+		c0.9,0.2,1.8,0.4,2.6,0.7c0.1,0,0.2,0.1,0.3,0.2c1,1.1,2.1,2.3,3.1,3.4c0.4,0.4,0.8,0.5,1.4,0.4c0.2,0,0.4-0.1,0.5-0.2
+		c0.1,0.5,0.2,1,0.2,1.5c0.1,0.8,0.2,1.5,0.2,2.3C46.7,25.2,46.7,25.3,46.7,25.4z"/>
+            <path class="st0" d="M13.1,31v4.1l0.7-0.3v-4.4h-0.4C13.2,30.3,13.1,30.6,13.1,31z"/>
+            <path class="st0" d="M31.2,37.3c0.1,0.2,0.2,0.2,0.3,0.2c0.1,0,0.2-0.1,0.3-0.3c0-0.1,0-0.1,0-0.2c0-0.1,0-0.2,0-0.4v-5.6
+		c0-0.1,0-0.3,0-0.4c0-0.1,0-0.2,0-0.2c0-0.2-0.1-0.3-0.3-0.3c-0.2,0-0.3,0.1-0.3,0.2c0,0.1,0,0.1,0,0.2c0,0.1,0,0.2,0,0.3v5.7
+		c0,0.1,0,0.3,0,0.3C31.2,37.2,31.2,37.3,31.2,37.3z"/>
+            <path class="st0"
+                  d="M28.2,30.3h-0.3v2.8h0.3c0.2,0,0.3-0.1,0.3-0.4v-1.9C28.5,30.5,28.4,30.3,28.2,30.3z"/>
+            <path class="st0" d="M34.9,30.5c0-0.2-0.1-0.3-0.3-0.3c-0.2,0-0.3,0.1-0.3,0.2c0,0.1,0,0.1,0,0.2c0,0.1,0,0.2,0,0.3v5.7
+		c0,0.1,0,0.3,0,0.3c0,0.1,0,0.2,0,0.2c0.1,0.2,0.2,0.2,0.3,0.2c0.1,0,0.2-0.1,0.3-0.3c0-0.1,0-0.1,0-0.2c0-0.1,0-0.2,0-0.4v-5.6
+		c0-0.1,0-0.3,0-0.4C35,30.6,34.9,30.6,34.9,30.5z"/>
+            <path class="st0" d="M10,34.3H9.8v3.2H10c0.2,0,0.3-0.2,0.3-0.5v-2.3C10.4,34.4,10.3,34.3,10,34.3z"/>
+            <path class="st0" d="M10,30.4H9.8v2.8H10c0.2,0,0.3-0.2,0.3-0.4v-1.9C10.4,30.6,10.3,30.4,10,30.4z"/>
+</g>
+</svg>
+</div>
+
+<div class="menu_left">
+    <img class="swipe home" src="assets/home/svg/swipe.svg"
+         alt="ekskluzywne medble, wyjątkowe projekty, krzesła fotele stoły, stal drewno i szkło">
+
+    <div class="menu_container">
+
+        <div class="langSeting">
+            <button (click)="setLang('pl')" [ngClass]="activeLangPL">PL</button>
+            <button (click)="setLang('en')" [ngClass]="activeLangEN">EN</button>
+        </div>
+        <div class="background"></div>
+
+        <div class="menu-box">
+            <div class="menu-hr"></div>
+            <div class="menu-hr"></div>
+            <div class="menu-hr"></div>
+        </div>
+        <ul class="menu">
+            <li><a href="//fb.me/Back2RootsPL"><span class="opis_mobile">Facebook</span><i
+                    class="fa fa-facebook"></i></a></li>
+            <li><a href="//www.instagram.com/back2rootspl/"><span class="opis_mobile">Instagram</span><i
+                    class="fa fa-instagram"></i></a></li>
+            <li><a href="//pl.pinterest.com/back2rootspl/"><span class="opis_mobile">Pinterest</span><i
+                    class="fa fa-pinterest"></i></a></li>
+            <li><a href="#onas" class="menu_item"><span class="opis_mobile">{{ 'Onas' | translate }}</span><i
+                    class="fa fa-info-circle"></i></a></li>
+            <li><a href="#kontakt" class="menu_item"><span class="opis_mobile">{{ 'Kontakt' | translate }}</span><i
+                    class="fa fa-envelope"></i></a></li>
+
+
+
+        </ul>
+
+    </div>
+
+
+</div>
+<div style="opacity: 1; width: 1px; height: 1px; z-index: 2;" class="dumny_nav">
+    <!--<a routerLink='/'>Strona główna</a>-->
+
+
+
+
+</div>
+<div class="images_galery_more">
+
+    <img class="swipe" src="assets/home/svg/swipe.svg"/>
+    <h1 class="textTitle">&nbsp</h1>
+    <div class="textContent"></div>
+    <div class="close">Close</div>
+    <div id="menuImage">
+        <style type="text/css">
+            .stx0 {
+                fill: none;
+                stroke: #FFFFFF;
+                stroke-miterlimit: 45;
+                stroke-width: 1px;
+            }
+        </style>
+
+        <div class="prevImage">
+
+            <svg version="1.1"
+                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                 xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+                 x="0px" y="0px" width="15.7px" height="30.4px" viewBox="0 0 15.7 30.4"
+                 style="enable-background:new 0 0 15.7 30.4;"
+                 xml:space="preserve">
+            <style type="text/css">
+
+            </style>
+                <defs>
+            </defs>
+                <polyline class="stx0" points="15.6,0.2 0.4,15.4 15.1,30.2 "/>
+            </svg>
+
+
+        </div>
+        <div class="nextImage">
+
+            <svg version="1.1"
+                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                 xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+                 x="0px" y="0px" width="16.3px" height="30.7px" viewBox="0 0 16.3 30.7"
+                 style="enable-background:new 0 0 16.3 30.7;"
+                 xml:space="preserve">
+
+              <defs>
+              </defs>
+                <polyline class="stx0" points="0.4,30.4 15.6,15.1 0.8,0.4 "/>
+        </svg>
+
+
+        </div>
+    </div>
+
+
+</div>
+
+<input #currentSlideInput class="currentSlide" style="color: white;" type="hidden"/>
+<input #stateRef class="stateRef" style="color: white;" type="hidden" value="home"/>
+
+<!-- Wrapper -->
+
+
+<div id="wrapper">
+
+
+    <div class="zs-enabled">
+        <!--<div class="zs-enabled overlay-dots">-->
+        <div class="vinette"></div>
+        <div class="dots_"></div>
+
+        <div class="zs-slideshow">
+
+            <div class="zs-slides">
+
+                <div class="gl-flash">
+                    <div class='gl'></div>
+                    <div class='gl'></div>
+                    <div class='gl'>
+                        <div class="dots_"></div>
+                    </div>
+                    <div class="dots_"></div>
+                </div>
+
+                <div class="zs-slide active"
+                     style="background-image: url('../assets/home/images/gal/shezlong/slide.jpg'); ">
+                    <h1 class="textTitle disabled">Aviator Lounge</h1>
+
+                    <input type="hidden" class="hash" value="aviator">
+                    <div class="textContent disabled">
+
+
+                        <h1>Aviator Lounge</h1>
+
+
+                        <div class="desc"></div>
+
+
+                        <div class="row">
+                            <div class="col-md-5">
+
+                                <div class="table">
+
+                                    <ul [innerHTML]="'products.aviator.dane' | translate">
+
+
+                                    </ul>
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-2 small_hide">&nbsp;</div>
+                            <div class="col-md-5">
+
+                                <div class="table">
+                                    <p>{{ 'Wymiary' | translate }}:</p>
+
+                                    <ul>
+                                        <li>{{ 'Szerokosc' | translate }} : 670mm</li>
+                                        <li>{{ 'Dlugosc' | translate }} : 1715mm</li>
+                                        <li>{{ 'Wysokosc' | translate }} : 950mm</li>
+                                    </ul>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+
+                    </div>
+
+                    <div class="imagesContent disabled">
+
+                        <input type="hidden" class="imgCurrent" value="0">
+
+
+                        <img src="../../../assets/home/images/gal/shezlong/slide-2.jpg" height="943" width="2000"
+                             alt="Aviator Lounge - metalowy shezlong naturalna skóra bydlęca, projekt Back2Roots, czerwony, garbowana"/>
+                        <img src="../../../assets/home/images/gal/shezlong/slide-3.jpg" height="943" width="2000"
+                             alt="Aviator Lounge - metalowy shezlong garbowana roślinnie, projekt Back2Roots, czerwony, garbowana"/>
+                        <img src="../../../assets/home/images/gal/shezlong/slide-4.jpg" height="943" width="2000"
+                             alt="Aviator Lounge - metalowy shezlong ręcznie szyty i barwiony, projekt Back2Roots, czerwony, garbowana"/>
+                        <img src="../../../assets/home/images/gal/shezlong/slide-5.jpg" height="943" width="2000"
+                             alt="Aviator Lounge - metalowy shezlong elementy stalowe Back2Roots, czerwony, garbowana"/>
+                        <img src="../../../assets/home/images/gal/shezlong/slide-6.jpg" height="943" width="2000"
+                             alt="Aviator Lounge - metalowy shezlong design, projekt Back2Roots, czerwony, garbowana"/>
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="zs-slide" style="background-image: url('../assets/home/images/gal/fotel/slide.jpg');">
+                    <input type="hidden" class="hash" value="strapchair">
+                    <h1 class="textTitle disabled">Strap Chair</h1>
+                    <div class="textContent disabled">
+
+                        <h1>Strap Chair</h1>
+
+                        <div class="desc" [innerHTML]="'products.strapchair.opis' | translate"></div>
+
+
+                        <div class="row">
+                            <div class="col-md-5">
+
+                                <div class="table">
+
+                                    <ul [innerHTML]="'products.strapchair.dane' | translate"></ul>
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-2 small_hide">&nbsp;</div>
+                            <div class="col-md-5">
+
+                                <div class="table">
+                                    <p>{{ 'Wymiary' | translate }}</p>
+
+                                    <ul>
+                                        <li>{{ 'Szerokosc' | translate }} : 780mm</li>
+                                        <li>{{ 'Dlugosc' | translate }} : 920mm</li>
+                                        <li>{{ 'Wysokosc' | translate }} : 960mm</li>
+                                    </ul>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="imagesContent disabled">
+
+                        <input type="hidden" class="imgCurrent" value="0">
+
+
+                        <img src="assets/home/images/gal/fotel/slide-2.jpg" height="943" width="2000"
+                             alt="Strap Chair - Metalowy fotel, skóra nappa. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/fotel/slide-3.jpg" height="943" width="2000"
+                             alt="Strap Chair - Metalowy fotel, drewno dębowe. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/fotel/slide-4.jpg" height="943" width="2000"
+                             alt="Strap Chair - Metalowy fotel, skórzane pasy. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/fotel/slide-5.jpg" height="943" width="2000"
+                             alt="Strap Chair - Metalowy fotel, czarna skóra. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/fotel/slide-6.jpg" height="943" width="2000"
+                             alt="Strap Chair - Wygodny fotel. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/fotel/slide-7.jpg" height="943" width="2000"
+                             alt="Strap Chair - Unikatowy design. projekt Back2Roots"/>
+
+
+                    </div>
+
+
+                </div>
+
+
+                <div class="zs-slide" style="background-image: url('../assets/home/images/gal/stol/slide.jpg'); ">
+                    <input type="hidden" class="hash" value="bolttable">
+                    <h1 class="textTitle disabled">Bolt Table</h1>
+
+
+                    <div class="textContent disabled">
+
+                        <h1>Bolt Table</h1>
+
+
+                        <div class="desc" [innerHTML]="'products.boltTable.opis' | translate"></div>
+
+
+                        <div class="row">
+                            <div class="col-md-5">
+
+                                <div class="table">
+
+
+                                    <ul [innerHTML]="'products.boltTable.dane' | translate"></ul>
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-2 small_hide">&nbsp;</div>
+                            <div class="col-md-5">
+
+                                <div class="table">
+                                    <p>{{ 'Wymiary' | translate }}:</p>
+
+                                    <ul>
+                                        <li>{{ 'Szerokosc' | translate }}: 1100mm</li>
+                                        <li>{{ 'Dlugosc' | translate }}: 2500mm</li>
+                                        <li>{{ 'Wysokosc' | translate }}: 770mm</li>
+                                    </ul>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="imagesContent disabled">
+
+                        <input type="hidden" class="imgCurrent" value="0">
+
+                        <img src="../../../assets/home/images/gal/stol/slide-2.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-3.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-4.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-5.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-6.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-7.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+                        <img src="../../../assets/home/images/gal/stol/slide-8.jpg" height="943" width="2000"
+                             alt="Bolt Table - Industrial design stół konferencyjny, szkło hartowane. projekt Back2Roots"/>
+
+
+                    </div>
+
+
+                </div>
+
+                <div class="zs-slide slide-cranelamp" style="background-image: url('../assets/home/images/gal/lamp/slide.jpg'); ">
+
+
+                    <input type="hidden" class="hash" value="cranelamp">
+
+
+                    <h1 class="textTitle disabled">Crane Lamp</h1>
+                    <div class="textContent disabled">
+
+                        <h1>Crane Lamp</h1>
+
+                        <div class="desc" [innerHTML]="'products.craneLamp.opis' | translate"></div>
+
+
+                        <div class="row">
+                            <div class="col-md-5">
+
+                                <div class="table">
+
+                                    <ul [innerHTML]="'products.craneLamp.dane' | translate"></ul>
+
+
+                                </div>
+
+                            </div>
+                            <div class="col-md-2 small_hide">&nbsp;</div>
+                            <div class="col-md-5">
+
+                                <div class="table">
+                                    <p>{{ 'Wymiary' | translate }}:</p>
+
+                                    <ul>
+                                        <li>{{ 'Szerokosc' | translate }}: 250mm</li>
+                                        <li>{{ 'Dlugosc' | translate }}: 970mm</li>
+                                        <li>{{ 'Wysokosc' | translate }}: 1850mm</li>
+                                    </ul>
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="imagesContent disabled">
+
+                        <input type="hidden" class="imgCurrent" value="0">
+
+                        <img src="assets/home/images/gal/lamp/slide-2.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-3.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-4.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-5.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-6.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-7.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-8.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+                        <img src="assets/home/images/gal/lamp/slide-9.jpg" height="943" width="2000"
+                             alt="Crane Lamp - 200 letnia dębowa belka - lampa z litego drewna. projekt Back2Roots"/>
+
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+        </div>
+
+
+        <!--<ul class="images_galery">-->
+        <!--<li class="galery_item active" style="background-image: url('https://picsum.photos/1200');background-size:cover;" ></li>-->
+
+        <!--</ul>-->
+
+
+        <header id="header">
+
+            <div class="content">
+                <div class="inner">
+                    <img class="center_logo" src="assets/home/svg/logo.svg"
+                         alt="Back2Roots -  wyjątkowe meble - autorskie projekty">
+
+
+                </div>
+            </div>
+
+            <nav>
+
+
+                <ul>
+
+
+                    <li>
+
+                        <a class="prev" #prev href="#" (click)="prevSlide()">
+                            <svg version="1.1"
+                                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                 xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+                                 x="0px" y="0px" width="15.7px" height="30.4px" viewBox="0 0 15.7 30.4"
+                                 style="enable-background:new 0 0 15.7 30.4;"
+                                 xml:space="preserve">
+
+            <defs>
+            </defs>
+                                <polyline class="stx0" points="15.6,0.2 0.4,15.4 15.1,30.2 "/>
+            </svg>
+
+
+                        </a>
+                        <a class="next" href="" (click)="nextSlide()" >
+
+                            <svg version="1.1"
+                                 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                                 xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+                                 x="0px" y="0px" width="16.3px" height="30.7px" viewBox="0 0 16.3 30.7"
+                                 style="enable-background:new 0 0 16.3 30.7;"
+                                 xml:space="preserve">
+
+              <defs>
+              </defs>
+                                <polyline class="stx0" points="0.4,30.4 15.6,15.1 0.8,0.4 "/>
+            </svg>
+
+                        </a>
+
+                    </li>
+
+
+                    <li>
+
+                        <h1 class="aniated-text-h1 titleHeader"></h1>
+
+                    </li>
+
+
+                </ul>
+
+                <div class="more_button ditails">
+
+                    <!-- Generator: Adobe Illustrator 22.1.0, SVG Export Plug-In  -->
+                    <!-- Generator: Adobe Illustrator 22.1.0, SVG Export Plug-In  -->
+                    <svg version="1.1"
+                         xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                         xmlns:a="http://ns.adobe.com/AdobeSVGViewerExtensions/3.0/"
+                         x="0px" y="0px" width="32.5px" height="28.9px" viewBox="0 0 32.5 28.9"
+                         style="enable-background:new 0 0 32.5 28.9;"
+                         xml:space="preserve">
+<style type="text/css">
+	.st0 {
+        fill: #FFFFFF;
+    }
+</style>
+                        <defs>
+</defs>
+                        <g id="_x30_0r4Lt.tif_2_">
+	<g>
+		<path class="st0" d="M24.2,15.6c-0.5-0.2-0.9-0.5-1.3-0.6c-0.8-0.4-0.8-0.3-0.8-1.3c0-3.6,0-7.1,0-10.7c0-0.7-0.2-0.9-0.9-0.9
+			c-6,0-12.1,0-18.1,0C2.3,2.1,2.1,2.3,2.1,3c0,7.6,0,15.2,0,22.8c0,0.8,0.1,0.9,0.9,0.9c5.8,0,11.5,0,17.3,0c0.7,0,1.4,0,2.1,0
+			c0.1,0,0.2,0.1,0.3,0.1c0.1,0.1,0.2,0.2,0.3,0.3c0.2,0.2,0.5,0.5,0.4,0.6c-0.2,0.3-0.4,0.7-0.7,0.9c-0.2,0.1-0.5,0.2-0.7,0.2
+			c-0.3,0-0.5,0-0.8,0c-6.1,0-12.2,0-18.3,0c-1.1,0-2-0.3-2.6-1.3c-0.2-0.4-0.4-1-0.4-1.5c0-7.8,0-15.5,0-23.3C0,1.1,1.1,0,2.8,0
+			C9,0,15.2,0,21.4,0c1.8,0,2.9,1.4,2.9,2.9c0,4.1,0,8.2,0,12.3C24.2,15.3,24.2,15.4,24.2,15.6z"/>
+        <path class="st0"
+              d="M17.6,6.7c0,0.7,0,1.4,0,2.1c-4.5,0-8.9,0-13.4,0c0-0.7,0-1.4,0-2.1C8.6,6.7,13.1,6.7,17.6,6.7z"/>
+        <path class="st0" d="M4.1,12.9c4.5,0,9,0,13.5,0c0,0.7,0,1.4,0,2.1c-0.2,0-0.3,0-0.5,0c-4.2,0-8.4,0-12.5,0
+			c-0.4,0-0.5-0.1-0.5-0.5C4.1,14,4.1,13.4,4.1,12.9z"/>
+	</g>
+                            <path class="st0" d="M23.1,17.3L23.1,17.3c-0.6,0-1.1-0.5-1.1-1.1v-8c0-0.6,0.5-1.1,1.1-1.1h0c0.6,0,1.1,0.5,1.1,1.1v8
+		C24.2,16.8,23.7,17.3,23.1,17.3z"/>
+                            <path class="st0" d="M23.1,28.9h-4.2c-0.6,0-1.1-0.5-1.1-1.1v0c0-0.6,0.5-1.1,1.1-1.1h4.2c0.6,0,1.1,0.5,1.1,1.1v0
+		C24.2,28.4,23.7,28.9,23.1,28.9z"/>
+</g>
+                        <circle class="st0" cx="16" cy="22.2" r="2.3"/>
+                        <circle class="st0" cx="23.1" cy="22.2" r="2.3"/>
+                        <circle class="st0" cx="30.2" cy="22.2" r="2.3"/>
+</svg>
+
+
+                </div>
+
+            </nav>
+        </header>
+
+
+        <!-- Main -->
+        <div id="main">
+
+            <menu>
+
+
+                <div class="menu_logo"></div>
+
+
+            </menu>
+
+
+            <div class="articles_bg">
+
+
+            </div>
+
+
+            <!-- O nas -->
+            <article id="onas">
+                <h2 class="major">{{"Onas" | translate }}</h2>
+
+
+                <div class="row">
+
+                    <div class="col-md-6">
+
+                        <div class="text">
+
+
+                            <div [innerHTML]="'OnasText' | translate"></div>
+
+
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+            </article>
+
+            <!-- kontakt -->
+            <article id="kontakt">
+
+
+                <div class="close"></div>
+
+
+                <div class="col-md-12 col-sm-12 border-left-app">
+
+                    <div class="logo_small">
+
+                    </div>
+
+
+                    <h2 class="spacing">Back2Roots <span class="">by</span></h2>
+
+
+                    <h3>Stone and Wood sp. z o.o.<br><span class="small_h2">ul.Lwowska 3/1<br>34-100 Wadowice<br>
+              NIP: &nbsp;551-263-37-51
+            </span></h3>
+
+
+                    <ul class="link-small">
+                        <li><a href="mailto:kontakt@back2roots.pl"><i class="fa fa-envelope-o left"></i>kontakt@back2roots.pl</a>
+                        </li>
+                        <li><a href="tel:+48500350980"><i class="fa fa-phone left"></i>+48 500 350 980</a></li>
+                        <li><a href="tel:+48570226692"><i class="fa fa-phone left"></i>+48 570 226 692</a></li>
+
+                        <br>
+
+
+                    </ul>
+
+
+                </div>
+
+
+                <div class="col-md-12 col-sm-12 border-left-app">
+                    <!--<h2 class="major">Kontakt</h2>-->
+
+
+                    <form method="post" action="#">
+                        <div class="fields">
+                            <div class="field half">
+                                <label for="name">{{ "Imie_nazwisko" | translate }}</label>
+                                <input type="text" name="name" id="name" (click)="check=true"/>
+                            </div>
+                            <div class="field half">
+                                <label for="email">Email</label>
+                                <input type="text" name="email" id="email"/>
+                            </div>
+                            <div class="field">
+                                <label for="message">
+                                    {{ 'Wiadomosc' | translate }}
+                                </label>
+                                <textarea name="message" id="message" rows="4"></textarea>
+                            </div>
+                        </div>
+
+
+                        <div *ngIf="check==true" class="rodo-small">
+
+
+                            <div class="fields">
+
+                                <div class="field">
+                                    <input type="checkbox" name="rodo" id="zgodaRodo" value="zgodaRodo"
+                                           (change)="disableButton = !disableButton;">
+
+                                </div>
+
+                            </div>
+
+
+                            <p class="rodosmall">
+                                {{'rodoTekstSmall'| translate}}
+                            </p>
+
+
+                            <ul class="actions">
+                                <li><input type="submit" value="{{translateData['wyslij']}}" [disabled]="disableButton"
+                                           class="primary submitButton"/></li>
+                                <!--<li><input type="reset" value="Anuluj" class="reset"/></li>-->
+                            </ul>
+
+                        </div>
+
+                        <div class="form-messages"></div>
+                    </form>
+                    <div class="spinner"></div>
+
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <footer id="footer">
+
+        </footer>
+
+    </div>
+
+
+    <div style="display: none;">
+        <img class="back_g_kontakt disabled" src="assets/home/images/bg/slide.jpg" alt="Back2Roots ">
+        <img class="back_g_onas disabled" src="assets/home/images/bg/slide-3.jpg" alt="Back2Roots ">
+
+
+    </div>
+
+    <div id="dimensions" style="display: block; position: absolute; top:0px; left: 0px">
+    </div>
+
+
+</div>
